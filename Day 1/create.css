@@ -1,0 +1,37 @@
+
+body {
+    background-color: lightblue;
+    font-family: Arial;
+    margin: 30px;
+}
+
+h1 {
+    text-align: center;
+    color: darkblue;
+}
+
+h2 {
+    color: blue;
+}
+
+table {
+    width: 80%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: skyblue;
+}
+
+ul, ol {
+    background-color: white;
+    padding: 20px 40px;
+    line-height: 25px;
+}
